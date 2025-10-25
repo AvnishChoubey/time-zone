@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Zone</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div id="current-location-container">
+        <h1>TimeZone API</h1>
+        <h1>Your Current Time Zone</h1>
+        <div id="current-location-details">
+            <p id="name">Name of Time Zone: </p>
+            <div class="coordinates">
+                <pre id="lat" class="width50">Lat: </pre>
+                <pre id="lon" class="width50">Long: </pre>
+            </div>
+            <p id="std">Offset STD: </p>
+            <p id="std-seconds">Offset STD Seconds: </p>
+            <p id="dst">Offset DST: </p>
+            <p id="dst-seconds">Offset DST Seconds: </p>
+            <p id="country">Country: </p>
+            <p id="postcode">Postcode: </p>
+            <p id="city">City: </p>
+        </div>
+    </div>
+
+    <div id="address-container">
+        <p class="bold-text">Enter Address</p>
+        <input type="text" id="address" placeholder="Address">
+        <button type="submit" id="submit">Submit</button>
+        <section id="result-container">
+            <p class="bold-text">Your Result</p>
+            <div id="address-details"></div>
+        </section>
+        <div id="no-address">Please enter an address!</div>
+        <div id="invalid-address">Timezone could not be found</div>
+    </div>
+
+    <script type="text/javascript" src="./script.js"></script>
+</body>
+</html>
